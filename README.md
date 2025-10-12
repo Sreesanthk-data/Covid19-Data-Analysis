@@ -5,7 +5,7 @@
 This Project is a ** Covid 19 Data Analysis Dashboard** Designed to visualize and track the spread of Covid 19 across different states. The dashboard helps analyze **total samples , positive cases, negative cases, and trends over time**,enabling users to gain actionable insights from real-world data.
 
 ---
-## Objectivs 
+## Objectives
 - clean and preprocess raw COVID-19 data
 - Analyze trends in positive and Negative cases over time
 - create interactive vizualizations for better insights
